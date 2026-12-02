@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<body>
+<h1>login</h1>
+<form action="api/v1/journal" method="post">
+ 
+    <label for="user-email">Email </label>
+    <input id="user-email" type="email" name="user-email" placeholder="e.g johndoe@email.com">
+                <br>
+    <label for="user-password"> password</label>
+    <input id="user-password" type="password" name="user-password" placeholder="password" >
+                <br>
+    <input id="remember" type="checkbox" name="remember" >
+    <label for="remember">Remember Me</label>
+                
+    <a href="">Forget Password</a>
+                <br>
+    <button type="reset">Cancel</button>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
